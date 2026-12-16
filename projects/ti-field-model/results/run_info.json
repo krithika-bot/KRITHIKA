@@ -1,0 +1,15 @@
+{
+  "script": "run_sweep.py",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "utc": "2026-12-16T06:08:59+00:00",
+  "grid": {
+    "N": 241,
+    "half_width": 1.1
+  },
+  "zones": {
+    "deep": "r<=0.5",
+    "surface": "0.85<=r<=1.0, excluding 0.15 around each electrode"
+  }
+}

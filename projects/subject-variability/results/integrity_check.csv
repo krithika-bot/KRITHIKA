@@ -1,0 +1,6 @@
+method,recomputed,summary_csv,match
+eegnet,0.701,0.7009971509971511,True
+csp_lda,0.6191,0.6190883190883191,True
+bandpower_logreg,0.5835,0.5834757834757835,True
+gcn_identity,0.5811,0.5810541310541311,True
+gcn_distance,0.5688,0.5688034188034188,True

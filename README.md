@@ -36,6 +36,20 @@ My current goal is to build rigorous computational skills for neuroscience resea
 - Research prototyping
 - Experimental design
 
+## Start here
+
+**Research question that connects this work:** *When a brain-signal decoder is trained on other people, how well does it work for a new person, why does it fail for some, and can it tell when it is wrong?*
+
+| # | Project | Type | Key result (numbers from saved outputs) |
+|---|---|---|---|
+| 1 | [EEG graph neural network comparison](projects/eeg-gnn-fyp/README.md) | Empirical, 104 participants | EEGNet 70.1% (95% CI 67.9-72.4%); distance-graph GCN not better than its identity control (Holm p = 0.053) |
+| 2 | [Individual differences in decoding](projects/subject-variability/README.md) | Empirical, stored predictions | EEGNet 10th-90th percentile 56-87%; methods fail for overlapping people (Spearman 0.65); 5 people at or below 55% under every method |
+| 3 | [Can the decoder tell when it is wrong?](projects/decoder-confidence/README.md) | Empirical, stored predictions | Top-50% confident trials: 80.2% vs 70.1%; mean confidence does not find hard people (AUC 0.47) |
+| 4 | [Temporal interference in a point-source model](projects/ti-field-model/README.md) | Simulation, 4 tests | Centre/surface 0.89 vs 0.28 for one pair; four lobes, not one deep focus; no anatomy |
+| 5 | [Cross-subject sleep staging](projects/sleep-staging-crosssubject/README.md) | Code and tests only | **Not yet run on real data; no result claimed** |
+
+Each folder has its own README, a `results/` folder with `run_info.json` (software versions and input hashes), and the script that regenerates it. Healthy-volunteer public data only; nothing here is clinical evidence.
+
 ## Selected research projects
 
 ### NEURO STORE — Wearable Neuro-Muscular Monitoring Prototype
@@ -57,14 +71,14 @@ A reproducible computational neuroscience project using the open-access PhysioNe
 
 **Focus:** EEG • Python • MNE-Python • signal processing • spectral features • machine learning • reproducibility
 
-> Research project in development. Numerical results are only reported after the pipeline has actually been executed and checked.
+> Results are reported in the project folder and the full-cohort report.
 
 ### EEG Graph Neural Network — Final-year project
-A cross-subject EEG motor-imagery study comparing classical baselines, EEGNet, and electrode-graph models. The software implementation and software checks are complete; real-data experiments and empirical results are still pending.
+A cross-subject EEG motor-imagery study on 104 PhysioNet participants comparing classical baselines, EEGNet and electrode-graph models. Full-cohort results are in the project folder (EEGNet 70.1% mean participant accuracy; the distance graph did not beat its identity control after Holm correction).
 
 **Evidence:** [Full project documentation](projects/eeg-gnn-fyp/docs/PROJECT_DOCUMENTATION.md) · [Project source](projects/eeg-gnn-fyp/README.md) · [Software validation record](projects/eeg-gnn-fyp/docs/VALIDATION.md) · [Colab notebook](projects/eeg-gnn-fyp/notebooks/run_on_colab.ipynb)
 
-> Synthetic smoke-test output is not reported as research evidence. No real EEG performance result is claimed.
+> Results are specific to this public dataset and evaluation protocol. Synthetic smoke-test output is not reported as evidence.
 
 ### Neural Mass Model — Wilson–Cowan population dynamics
 A deterministic implementation of the published two-population excitatory/inhibitory model, with reproducible parameter sweeps, timestep sensitivity evidence, generated CSVs, and vector figures.

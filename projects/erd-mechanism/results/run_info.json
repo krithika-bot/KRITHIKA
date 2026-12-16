@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-16T18:31:03.567234+00:00",
+  "python": "3.13.18",
+  "mne": "1.13.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "n_participants": 104,
+  "n_boot": 2000,
+  "seed": 0,
+  "manifest_sha256": null,
+  "bands": {
+    "mu": [
+      8,
+      13
+    ],
+    "beta": [
+      13,
+      30
+    ]
+  },
+  "windows": {
+    "base": [
+      -1.0,
+      0.0
+    ],
+    "task": [
+      0.5,
+      4.0
+    ]
+  },
+  "inputs": {
+    "deep/preds.csv": "fbb16a6cc8417a3421ded7bb827f7bab58c0e5f4830616af7c5bcf0a05dd1bfc",
+    "classical/preds.csv": "d1556df655cb83e9d57e2737bb385f113cb5e6b73356cc88e869066aecac266e"
+  }
+}

@@ -118,7 +118,7 @@ md = ["# Individual differences in cross-subject decoding: results\n",
       f"## Participants at or below 55% under all of EEGNet, CSP+LDA and band-power: {len(hard)}\n",
       f"Participants at or above 70% under all three: {len(easy)}. IDs of the hard group are in `results/hard_subjects.csv`.\n",
       "## Limits\n- About 45 trials per person, so single-person accuracies are noisy; conclusions rest on group patterns.\n"
-      "- Only predictions were analysed. Why a person is hard (signal quality, mu/beta reactivity, strategy) needs the raw EEG; see `features_todo.md`.\n"
+      "- Only predictions were analysed. Why a person is hard (signal quality, mu/beta reactivity, strategy) needs the raw EEG; see the follow-up in `../erd-mechanism`.\n"
       "- Seeds differ in the training sets, not in the test trials, so seed agreement measures training-set sensitivity, not test-retest reliability of the person.\n"]
 (HERE / "results" / "summary.md").write_text("\n".join(md))
 json.dump(dict(script="analyse.py", python=sys.version.split()[0], platform=platform.platform(),

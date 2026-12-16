@@ -18,3 +18,4 @@ This portfolio intentionally distinguishes concepts, prototypes, experiments and
 | Decoder confidence | Complete (predictions-level) | Calibration, abstention and person-level reliability; person-level result is null (AUC 0.47). |
 | TI field model | Complete (simulation, 4 unit tests) | Toy point-source model; no anatomy, no biological claim. |
 | Sleep staging | Code ready, not run on real data | No result claimed. |
+| ERD mechanism (raw EEG) | Complete (17 Dec 2026) | Hypotheses written before the run; correlational, moderate effect; see `projects/erd-mechanism/results/`. |

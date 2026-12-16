@@ -20,7 +20,7 @@
 ## Limits
 - About 45 trials per person, so single-person numbers are noisy; the claims rest on group patterns.
 - Seeds change the training folds but every person is tested on the same trials, so seed agreement is not test–retest reliability.
-- Predictions only. *Why* a person is hard (signal quality, mu/beta reactivity, strategy) needs the raw EEG; the next step is to relate per-person accuracy to event-related desynchronisation, which requires re-downloading the public EDF files.
+- Predictions only. *Why* a person is hard (signal quality, mu/beta reactivity, strategy) needs the raw EEG; the follow-up in [`../erd-mechanism`](../erd-mechanism) relates per-person accuracy to event-related desynchronisation in the raw EEG.
 - Healthy volunteers, one public dataset, one task.
 
 ## Reproduce

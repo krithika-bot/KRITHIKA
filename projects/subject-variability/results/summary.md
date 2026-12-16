@@ -45,5 +45,5 @@ Participants at or above 70% under all three: 8. IDs of the hard group are in `r
 
 ## Limits
 - About 45 trials per person, so single-person accuracies are noisy; conclusions rest on group patterns.
-- Only predictions were analysed. Why a person is hard (signal quality, mu/beta reactivity, strategy) needs the raw EEG; see `features_todo.md`.
+- Only predictions were analysed. Why a person is hard (signal quality, mu/beta reactivity, strategy) needs the raw EEG; see the follow-up in `../erd-mechanism`.
 - Seeds differ in the training sets, not in the test trials, so seed agreement measures training-set sensitivity, not test-retest reliability of the person.

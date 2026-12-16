@@ -44,10 +44,11 @@ My current goal is to build rigorous computational skills for neuroscience resea
 |---|---|---|---|
 | 1 | [EEG graph neural network comparison](projects/eeg-gnn-fyp/README.md) | Empirical, 104 participants | EEGNet 70.1% (95% CI 67.9-72.4%); distance-graph GCN not better than its identity control (Holm p = 0.053) |
 | 2 | [Individual differences in decoding](projects/subject-variability/README.md) | Empirical, stored predictions | EEGNet 10th-90th percentile 56-87%; methods fail for overlapping people (Spearman 0.65); 5 people at or below 55% under every method |
-| 3 | [Why does the decoder fail for some people? (raw EEG)](projects/erd-mechanism/README.md) | Empirical, raw EEG, hypotheses stated first | All 15 correlations positive (0.20-0.37); EEGNet vs mu/beta desynchronisation strength 0.28-0.29, Holm p = 0.028 |
-| 4 | [Can the decoder tell when it is wrong?](projects/decoder-confidence/README.md) | Empirical, stored predictions | Top-50% confident trials: 80.2% vs 70.1%; mean confidence does not find hard people (AUC 0.47) |
-| 5 | [Temporal interference in a point-source model](projects/ti-field-model/README.md) | Simulation, 4 tests | Centre/surface 0.89 vs 0.28 for one pair; four lobes, not one deep focus; no anatomy |
-| 6 | [Cross-subject sleep staging](projects/sleep-staging-crosssubject/README.md) | Code and tests only | **Not yet run on real data; no result claimed** |
+| 3 | [Why does the decoder fail for some people? (raw EEG)](projects/erd-mechanism/README.md) | Empirical, raw EEG, hypotheses stated first | All 15 correlations positive (0.20-0.37); EEGNet vs mu/beta desynchronisation strength 0.28-0.29, Holm p = 0.030; depends on the time window |
+| 4 | [When does the decodable signal appear?](projects/erd-timecourse-latency/README.md) | Empirical, raw EEG, controls at 50% | Accuracy peaks with the first 1 s of EEG (64.1%) and is 61.3% with all 4 s; expectation that more EEG helps was refuted |
+| 5 | [Can the decoder tell when it is wrong?](projects/decoder-confidence/README.md) | Empirical, stored predictions | Top-50% confident trials: 80.2% vs 70.1%; mean confidence does not find hard people (AUC 0.47) |
+| 6 | [Temporal interference in a point-source model](projects/ti-field-model/README.md) | Simulation, 4 tests | Centre/surface 0.89 vs 0.28 for one pair; four lobes, not one deep focus; no anatomy |
+| 7 | [Cross-subject sleep staging](projects/sleep-staging-crosssubject/README.md) | Code and tests only | **Not yet run on real data; no result claimed** |
 
 Each folder has its own README, a `results/` folder with `run_info.json` (software versions and input hashes), and the script that regenerates it. Healthy-volunteer public data only; nothing here is clinical evidence.
 

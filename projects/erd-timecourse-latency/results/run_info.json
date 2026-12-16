@@ -1,0 +1,21 @@
+{
+  "sampling_hz_decoding": 80,
+  "generated": "2026-12-16T19:13:57.123071+00:00",
+  "python": "3.13.18",
+  "mne": "1.13.2",
+  "n_participants": 104,
+  "n_trials": 4680,
+  "n_boot": 2000,
+  "seed": 0,
+  "windows": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "csp_components": 6
+}

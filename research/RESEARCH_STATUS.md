@@ -19,3 +19,4 @@ This portfolio intentionally distinguishes concepts, prototypes, experiments and
 | TI field model | Complete (simulation, 4 unit tests) | Toy point-source model; no anatomy, no biological claim. |
 | Sleep staging | Code ready, not run on real data | No result claimed. |
 | ERD mechanism (raw EEG) | Complete (17 Dec 2026) | Hypotheses written before the run; correlational, moderate effect; see `projects/erd-mechanism/results/`. |
+| ERD time course and latency | Complete (17 Dec 2026) | Hypotheses and controls written first; one expectation refuted; see `projects/erd-timecourse-latency/results/`. |

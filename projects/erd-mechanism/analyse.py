@@ -25,7 +25,7 @@ mne.set_log_level("ERROR")
 HERE = Path(__file__).resolve().parent
 SRC = HERE.parent / "eeg-gnn-fyp" / "results" / "full_cohort"
 RUNS = (4, 8, 12)
-BASE = (-1.0, 0.0); TASK = (0.5, 4.0)
+BASE = (-1.0, 0.0); TASK = (0.5, 1.5)     # equal 1-s windows so Welch frequency grids match; other windows: sensitivity.py
 MU = (8, 13); BETA = (13, 30); FLANK = [(5, 7), (14, 16)]
 ap = argparse.ArgumentParser(); ap.add_argument("--raw-root", required=True); args = ap.parse_args()
 RAW = Path(args.raw_root)
@@ -55,8 +55,7 @@ for s in subs:
     X = ep.get_data(); y = (ep.events[:, 2] == 3).astype(int)
     ib = (t >= BASE[0]) & (t < BASE[1]); it = (t >= TASK[0]) & (t < TASK[1])
     xb, xt = X[..., ib], X[..., it]
-    # equalise window length so Welch frequency grids match
-    n = min(xb.shape[-1], xt.shape[-1]); xb, xt = xb[..., :n], xt[..., :n]
+    assert xb.shape[-1] == xt.shape[-1]
     d_mu = bandlog(xt, sf, MU) - bandlog(xb, sf, MU)         # (trials, [C3, C4, Cz]) log-ratio; negative = desynchronisation
     d_be = bandlog(xt, sf, BETA) - bandlog(xb, sf, BETA)
     ch = ep.ch_names; c3, c4, cz = ch.index("C3"), ch.index("C4"), ch.index("Cz")

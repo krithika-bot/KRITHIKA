@@ -1,0 +1,30 @@
+name: Project checks
+
+on:
+  push:
+    paths:
+      - 'projects/**'
+      - '.github/workflows/projects-check.yml'
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install numpy pandas scipy matplotlib scikit-learn pytest
+      - name: Compile all analysis scripts
+        run: python -m compileall -q projects/subject-variability projects/decoder-confidence projects/erd-mechanism projects/erd-timecourse-latency projects/ti-field-model projects/sleep-staging-crosssubject
+      - name: Temporal-interference model tests
+        run: cd projects/ti-field-model && python -m pytest -q
+      - name: Sleep-staging feature tests
+        run: cd projects/sleep-staging-crosssubject && python -m pytest -q
+      - name: Re-run analyses that use stored predictions
+        run: |
+          cd projects/subject-variability && python analyse.py
+          cd ../decoder-confidence && python analyse.py

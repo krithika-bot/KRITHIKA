@@ -1,40 +1,11 @@
-# Krithika Mala
+# Krithika K
 
-### B.Sc. Computer Science (AI/ML) | Computational Neuroscience | Neurotechnology | Research R&D
+**Computational neuroscience portfolio: EEG decoding, individual differences, and what makes brain-signal decoders fail.**
+B.Sc. Computer Science (AI & ML), VISTAS, Chennai (expected May 2027). Applying for postgraduate research training in neuroscience and neurotechnology.
 
-I am a B.Sc. Computer Science student specializing in Artificial Intelligence and Machine Learning, developing a research direction at the intersection of computation, biological signals and neuroscience.
+[Portfolio site](https://krithika-bot.github.io/KRITHIKA/) · [CV (PDF)](docs/assets/Krithika_K_Academic_CV.pdf) · [Research status](research/RESEARCH_STATUS.md) · [How to reproduce](REPRODUCE.md) · krithikamala23@gmail.com
 
-My current goal is to build rigorous computational skills for neuroscience research: Python, machine learning, data analysis, signal processing and scientific computing, while developing foundational knowledge of EEG, EMG and multimodal physiological data.
-
-## Research interests
-
-- Computational neuroscience
-- Neural and physiological signal analysis
-- Machine learning for neuroscience
-- EEG / EMG and multimodal biosignals
-- Brain dynamics and human-state modelling
-- Non-invasive neurotechnology
-- Human-centred AI and assistive technology
-- Scientific computing, statistics and reproducible research
-
-## Technical foundation
-
-**Computer Science & AI/ML**
-- Python
-- Machine Learning
-- Artificial Intelligence
-- Data Analysis & Statistics
-- R
-- Object-Oriented Programming
-- Data Structures & Algorithms
-
-**Research / engineering areas being developed**
-- Signal processing
-- Time-series analysis
-- Physiological sensor data
-- Wearable sensing
-- Research prototyping
-- Experimental design
+All results here come from saved output files in each project's `results/` folder. Each project states its hypotheses, its limits, and what it does **not** show. Public, healthy-volunteer data only; nothing is clinical evidence. Null and modest results are reported as such.
 
 ## Start here
 
@@ -52,80 +23,30 @@ My current goal is to build rigorous computational skills for neuroscience resea
 
 Each folder has its own README, a `results/` folder with `run_info.json` (software versions and input hashes), and the script that regenerates it. Healthy-volunteer public data only; nothing here is clinical evidence.
 
-## Selected research projects
+## Evidence standards used in every project
 
-### NEURO STORE — Wearable Neuro-Muscular Monitoring Prototype
-A non-invasive research prototype exploring longitudinal monitoring of neuromuscular activity and movement using wearable sensing, EMG/IMU data and personal-baseline analysis.
+- **Participant-wise evaluation.** Train and test people never overlap; confidence intervals are bootstrapped over participants.
+- **Pre-stated hypotheses and controls.** Written in the script before the first run; label-shuffle and pre-cue controls where relevant.
+- **Multiple-comparison correction.** Holm adjustment is reported; uncorrected values are labelled.
+- **Provenance.** `run_info.json` stores software versions and SHA-256 hashes of inputs; 312 EDF files were checksum-verified.
+- **Errors are documented.** The [ERD mechanism README](projects/erd-mechanism/README.md) contains a correction note for an analysis-window mis-statement found and fixed during review.
+- **Tests and CI.** Unit tests for the simulation and feature code run on every push (see `.github/workflows/`).
 
-**Focus:** EMG • IMU • signal processing • wearable sensing • longitudinal data
+## Repository layout
 
-> Prototype / R&D stage. Not a diagnostic or treatment device.
+```
+projects/        one folder per study (README, code, results, figures)
+research/        status log and earlier concept notes
+docs/            portfolio website (GitHub Pages) and CV
+REPRODUCE.md     environment and commands
+```
 
-### Neuro-Behavior Network (NBN)
-A conceptual R&D framework for computational modelling of human state from multimodal physiological and behavioural signals, with emphasis on temporal modelling, individual baselines, uncertainty and responsible decision support.
+## Earlier work and concept notes (not evidence)
 
-**Focus:** AI/ML • multimodal signals • human-state modelling • computational neuroscience
+Smaller demonstrations ([signal processing](projects/signal-processing-basics/README.md), [EMG features](projects/emg-feature-demo/README.md), [time-series ML](projects/time-series-ml-demo/README.md), [EEG baseline](projects/eeg-analysis/README.md)) use synthetic or public data to show the computational foundation. The [Wilson-Cowan neural mass model](projects/neural-mass-model/README.md) is a software simulation only. Two early concept notes, [NEURO STORE](projects/NEURO_STORE.md) and [NBN](projects/NBN.md), describe ideas with **no experimental validation** and are kept only for history.
 
-> Conceptual R&D stage. No experimental validation is claimed yet.
+## Contact
 
-### EEG Analysis — Public Motor-Task EEG
-A reproducible computational neuroscience project using the open-access PhysioNet EEG Motor Movement/Imagery Dataset through MNE-Python. The first implementation uses documented motor-execution runs to build a preprocessing → spectral-feature → subject-grouped baseline ML pipeline.
+krithikamala23@gmail.com · [Portfolio](https://krithika-bot.github.io/KRITHIKA/) · [CV](docs/assets/Krithika_K_Academic_CV.pdf)
 
-**Focus:** EEG • Python • MNE-Python • signal processing • spectral features • machine learning • reproducibility
-
-> Results are reported in the project folder and the full-cohort report.
-
-### EEG Graph Neural Network — Final-year project
-A cross-subject EEG motor-imagery study on 104 PhysioNet participants comparing classical baselines, EEGNet and electrode-graph models. Full-cohort results are in the project folder (EEGNet 70.1% mean participant accuracy; the distance graph did not beat its identity control after Holm correction).
-
-**Evidence:** [Full project documentation](projects/eeg-gnn-fyp/docs/PROJECT_DOCUMENTATION.md) · [Project source](projects/eeg-gnn-fyp/README.md) · [Software validation record](projects/eeg-gnn-fyp/docs/VALIDATION.md) · [Colab notebook](projects/eeg-gnn-fyp/notebooks/run_on_colab.ipynb)
-
-> Results are specific to this public dataset and evaluation protocol. Synthetic smoke-test output is not reported as evidence.
-
-### Neural Mass Model — Wilson–Cowan population dynamics
-A deterministic implementation of the published two-population excitatory/inhibitory model, with reproducible parameter sweeps, timestep sensitivity evidence, generated CSVs, and vector figures.
-
-**Evidence:** [Complete project documentation](projects/neural-mass-model/PROJECT_DOCUMENTATION.md) · [Methods](projects/neural-mass-model/docs/METHODS.md) · [Results](projects/neural-mass-model/docs/RESULTS.md) · [Reproduction code](projects/neural-mass-model/scripts/run_analysis.py)
-
-> Software simulation only. No EEG, human, animal, or clinical data were used, and no biological validity is claimed.
-
-## Reproducible computational demonstrations
-
-These small projects are deliberately reproducible and use synthetic data. They demonstrate the computational foundation behind my transition from AI/ML toward neuroscience research.
-
-- [Signal Processing Basics](projects/signal-processing-basics/README.md) — filtering and feature extraction from a synthetic time-series.
-- [EMG Feature Demonstration](projects/emg-feature-demo/README.md) — common time-domain features from a synthetic EMG-like signal.
-- [Time-Series ML Demonstration](projects/time-series-ml-demo/README.md) — feature engineering, classification and evaluation on synthetic data.
-- [EEG Analysis](projects/eeg-analysis/README.md) — real public EEG dataset workflow with subject-grouped baseline evaluation.
-
-> Synthetic demonstrations are educational software projects, not human-subject experiments and not clinical models.
-
-## Research documentation
-
-- [Research Portfolio](research/README.md)
-- [Research Status](research/RESEARCH_STATUS.md)
-- [NEURO STORE](projects/NEURO_STORE.md)
-- [NBN](projects/NBN.md)
-- [NBN Research Manuscript Draft v1](research/NBN_Research_Manuscript_Draft_v1.md)
-- [EEG Analysis Research Report](projects/eeg-analysis/research_report.md)
-- [EEG-GNN Software Validation Record](projects/eeg-gnn-fyp/docs/VALIDATION.md)
-
-## Academic direction
-
-I am building a transition from Computer Science / AI/ML toward neuroscience research, with particular interest in computational analysis of neural signals, brain dynamics and non-invasive neurotechnology.
-
-## Research philosophy
-
-> Build carefully. Measure honestly. Learn across disciplines. Turn computational ideas into experimentally testable research.
-
-## Academic & professional links
-
-- **GitHub:** https://github.com/krithika-bot
-- **Email:kruthikamala23@gmail.
-- **Personal research portfolio:** [Add portfolio URL when available]
-
-> Keep only links that are active and professional. Do not publish a personal phone number or other sensitive information on the public GitHub profile unless you specifically want it public.
-
-## Current status
-
-This is a research-oriented student portfolio. Concepts, prototypes, experiments and manuscript drafts are explicitly distinguished; unpublished ideas are not presented as established results.
+> Build carefully. Measure honestly. Learn across disciplines.

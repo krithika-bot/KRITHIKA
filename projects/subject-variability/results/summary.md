@@ -1,6 +1,6 @@
 # Individual differences in cross-subject decoding: results
 
-Generated 2026-12-16 06:13 UTC by `analyse.py` from the held-out predictions of the full-cohort EEGMMIDB study (104 participants, participant-wise 5-fold CV, seeds 0-2).
+Generated 2026-12-18 09:54 UTC by `analyse.py` from the held-out predictions of the full-cohort EEGMMIDB study (104 participants, participant-wise 5-fold CV, seeds 0-2).
 
 ## Integrity check
 Recomputed per-participant mean accuracy matches `summary.csv` for every method (see `results/integrity_check.csv`).

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below and cite the PhysioNet EEG Motor Movement/Imagery Dataset."
+title: "Why cross-subject EEG decoders fail for some people: a computational portfolio"
+authors:
+  - family-names: K
+    given-names: Krithika
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/krithika-bot/KRITHIKA"
+url: "https://krithika-bot.github.io/KRITHIKA/"
+keywords:
+  - EEG
+  - motor imagery
+  - individual differences
+  - event-related desynchronisation
+  - reproducible research

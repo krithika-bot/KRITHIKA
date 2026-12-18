@@ -1,6 +1,6 @@
 # Can the decoder tell when it is wrong? Results
 
-Generated 2026-12-16 06:07 UTC by `analyse.py` from the held-out predictions of the full-cohort EEGMMIDB study (104 participants, participant-wise 5-fold CV, 3 seeds).
+Generated 2026-12-18 09:55 UTC by `analyse.py` from the held-out predictions of the full-cohort EEGMMIDB study (104 participants, participant-wise 5-fold CV, 3 seeds).
 
 Check performed before analysis: the stored predicted label agrees with the stored probability for more than 99% of trials in every method.
 

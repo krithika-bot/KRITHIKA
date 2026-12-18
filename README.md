@@ -3,7 +3,7 @@
 **Computational neuroscience portfolio: EEG decoding, individual differences, and what makes brain-signal decoders fail.**
 B.Sc. Computer Science (AI & ML), VISTAS, Chennai (expected May 2027). Applying for postgraduate research training in neuroscience and neurotechnology.
 
-[Portfolio site](https://krithika-bot.github.io/KRITHIKA/) · [CV (PDF)](docs/assets/Krithika_K_Academic_CV.pdf) · [Research status](research/RESEARCH_STATUS.md) · [How to reproduce](REPRODUCE.md) · krithikamala23@gmail.com
+[Portfolio site](https://krithika-bot.github.io/KRITHIKA/) · [Technical report (PDF)](docs/assets/Technical_Report_EEG_Decoder_Failure.pdf) · [CV (PDF)](docs/assets/Krithika_K_Academic_CV.pdf) · [Research status](research/RESEARCH_STATUS.md) · [How to reproduce](REPRODUCE.md) · krithikamala23@gmail.com
 
 All results here come from saved output files in each project's `results/` folder. Each project states its hypotheses, its limits, and what it does **not** show. Public, healthy-volunteer data only; nothing is clinical evidence. Null and modest results are reported as such.
 
@@ -37,7 +37,8 @@ Each folder has its own README, a `results/` folder with `run_info.json` (softwa
 ```
 projects/        one folder per study (README, code, results, figures)
 research/        status log and earlier concept notes
-docs/            portfolio website (GitHub Pages) and CV
+docs/            portfolio website (GitHub Pages), CV and technical report
+report/          script that builds the technical report from the saved results
 REPRODUCE.md     environment and commands
 ```
 

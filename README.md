@@ -3,7 +3,7 @@
 **Computational neuroscience portfolio: EEG decoding, individual differences, and what makes brain-signal decoders fail.**
 B.Sc. Computer Science (AI & ML), VISTAS, Chennai (expected May 2027). Applying for postgraduate research training in neuroscience and neurotechnology.
 
-[Portfolio site](https://krithika-bot.github.io/KRITHIKA/) · [Technical report (PDF)](docs/assets/Technical_Report_EEG_Decoder_Failure.pdf) · [CV (PDF)](docs/assets/Krithika_K_Academic_CV.pdf) · [Research status](research/RESEARCH_STATUS.md) · [How to reproduce](REPRODUCE.md) · krithikamala23@gmail.com
+[Portfolio site](https://krithika-bot.github.io/KRITHIKA/) · [Technical report (PDF)](docs/assets/Technical_Report_EEG_Decoder_Failure.pdf) · [Research proposal (PDF)](docs/assets/Research_Proposal_Stroke_Neurotechnology.pdf) · [CV (PDF)](docs/assets/Krithika_K_Academic_CV.pdf) · [Research status](research/RESEARCH_STATUS.md) · [How to reproduce](REPRODUCE.md) · krithikamala23@gmail.com
 
 All results here come from saved output files in each project's `results/` folder. Each project states its hypotheses, its limits, and what it does **not** show. Public, healthy-volunteer data only; nothing is clinical evidence. Null and modest results are reported as such.
 
